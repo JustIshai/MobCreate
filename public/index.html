@@ -1,1 +1,54 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobCreate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mob<span>Create</span></h1>
+        <p>Roblox Experience Creator</p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Create anywhere.</h2>
+            <p>Create Roblox experiences directly from your phone.</p>
+        </section>
+
+        <section class="creator">
+            <h2>New Experience</h2>
+
+            <label for="gameName">Experience Name</label>
+            <input
+                type="text"
+                id="gameName"
+                placeholder="Enter experience name"
+                maxlength="50"
+            >
+
+            <label for="gameDescription">Description</label>
+            <textarea
+                id="gameDescription"
+                placeholder="Describe your experience..."
+                maxlength="1000"
+            ></textarea>
+
+            <button id="createBtn">Create Experience</button>
+
+            <p id="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>MobCreate © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
